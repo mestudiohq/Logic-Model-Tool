@@ -1,0 +1,22 @@
+{
+  "name": "me-logic-model-builder",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A free, offline logic-model builder for nonprofit grantees: build a results chain (activity to community-level outcome) and attach indicators. Design and development by Logic Lab, LLC.",
+  "author": "M&E Studio (Logic Lab, LLC)",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/build-library.mjs",
+    "preview": "vite preview --port 4173"
+  },
+  "devDependencies": {
+    "lucide-static": "^1.48.0",
+    "vite": "^8.0.16",
+    "vite-plugin-singlefile": "^2.3.3"
+  },
+  "dependencies": {
+    "fflate": "^0.8.2"
+  }
+}

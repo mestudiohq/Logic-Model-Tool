@@ -1,0 +1,10 @@
+node_modules/
+dist/
+
+# Local development data. Never commit it.
+dev-fixture/
+
+*.local
+.env*
+.DS_Store
+Thumbs.db

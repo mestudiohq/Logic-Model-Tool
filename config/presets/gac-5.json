@@ -1,0 +1,156 @@
+{
+  "id": "gac-5",
+  "order": 1,
+  "name": "5 levels",
+  "tagline": "Shows the first change in people (skills, access) separately from the bigger change in behavior or condition. The most common shape for funder reporting.",
+  "framework": "Global Affairs Canada (GAC) Results-Based Management results chain",
+  "frameworkNote": "Activity / Output / Immediate Outcome / Intermediate Outcome / Ultimate Outcome in the framework's own words. A widely used, publicly documented results chain. The labels shown here are the ones the content library uses: Activity, Output, Short-term outcome, Longer-term outcome, Community-level outcome.",
+  "configNote": "Level ids are stable and referenced by every model row. Never change an id; labels and copy are free to edit. dataLevelIds maps each level to the indicator dataset's stable L1-L5 tags. altLabels are the common names a funder may use for a level; the grantee can pick one or type their own.",
+  "levels": [
+    {
+      "id": "L1",
+      "code": "act",
+      "order": 1,
+      "label": "Activities *",
+      "altLabels": [
+        "Activities",
+        "Strategies"
+      ],
+      "gacEquivalent": "Activity",
+      "definition": "The actions or work the program carries out using its resources.",
+      "wizardQuestion": "Describe what your program does",
+      "helpText": "Activities are the things you run: classes, sessions, visits, services. You track them with simple counts, like sessions held or people served. This is the easiest step because you know your activities best.",
+      "examples": [
+        "Run weekly job readiness workshops",
+        "Provide one-on-one coaching to local business owners",
+        "Give small grants to storefront improvement projects"
+      ],
+      "commonMistakes": [
+        "Writing a result here. If it describes a change in people, it belongs higher on the ladder."
+      ],
+      "soThatPrompt": "We run these activities so that...",
+      "indicatorGuidance": "Track activities with simple completion counts rather than formal indicators.",
+      "recommendedMax": null,
+      "dataLevelIds": [
+        "L1"
+      ],
+      "allowIndicators": false
+    },
+    {
+      "id": "L2",
+      "code": "out",
+      "order": 2,
+      "label": "Outputs *",
+      "altLabels": [
+        "Outputs",
+        "Products and services"
+      ],
+      "gacEquivalent": "Output",
+      "definition": "The actions participants take as a result of your activities. Examples are attending sessions, finishing a course or using a service.",
+      "wizardQuestion": "Describe how participants take part in your program",
+      "helpText": "Outputs are what your activities directly produce, still fully within your control: people trained, sessions delivered, projects completed. If your team did the work, the output happened, whether or not anything changed yet.",
+      "examples": [
+        "25 participants complete the full training course",
+        "Counseling sessions delivered to everyone enrolled"
+      ],
+      "commonMistakes": [
+        "\"People trained\" is an output, not an outcome. The outcome is what changes because they were trained.",
+        "Claiming change here. Outputs only say the work reached people."
+      ],
+      "soThatPrompt": "We deliver these outputs so that...",
+      "indicatorGuidance": "Count what was produced or delivered and who received it.",
+      "recommendedMax": null,
+      "dataLevelIds": [
+        "L2"
+      ],
+      "allowIndicators": true
+    },
+    {
+      "id": "L3",
+      "code": "imm",
+      "order": 3,
+      "label": "Short-Term Outcomes",
+      "altLabels": [
+        "Immediate outcome",
+        "Initial outcome",
+        "Short-term result"
+      ],
+      "gacEquivalent": "Immediate Outcome",
+      "definition": "The first change in people: new knowledge, skills, awareness, or access.",
+      "wizardQuestion": "Describe what people know, can do, or can reach right after your work",
+      "helpText": "This is the first rung of change: what people know, can do, or can get to right after your work. A skill gained, a resource identified, a service they can now reach. It is still close to your program.",
+      "examples": [
+        "Participants can name what they can afford before they start house hunting",
+        "Trainees demonstrate job interview skills"
+      ],
+      "commonMistakes": [
+        "Claiming behavior change here. Using the skill in daily life belongs one level up."
+      ],
+      "soThatPrompt": "People gain this so that...",
+      "indicatorGuidance": "Measure gains in knowledge, skills, or access.",
+      "recommendedMax": 2,
+      "dataLevelIds": [
+        "L3"
+      ],
+      "allowIndicators": true
+    },
+    {
+      "id": "L4",
+      "code": "int",
+      "order": 4,
+      "label": "Longer-Term Outcomes *",
+      "altLabels": [
+        "Intermediate outcome",
+        "Medium-term outcome"
+      ],
+      "gacEquivalent": "Intermediate Outcome",
+      "definition": "The change in behavior, practice, or situation your program exists to create.",
+      "wizardQuestion": "Describe what people do differently, or what improves in their lives",
+      "helpText": "This is the change your program exists for: people doing something differently, or their situation improving. This is the level funders ask about most. Most programs can really move only one or two outcomes.",
+      "examples": [
+        "Participants stay employed six months after placement",
+        "Assisted businesses stay open a year after the program ends"
+      ],
+      "commonMistakes": [
+        "Listing every good thing that could happen. Pick the one or two changes your work most directly drives."
+      ],
+      "soThatPrompt": "This change happens so that...",
+      "indicatorGuidance": "Measure changes in what people do or in their situation.",
+      "recommendedMax": 2,
+      "dataLevelIds": [
+        "L4"
+      ],
+      "allowIndicators": true
+    },
+    {
+      "id": "L5",
+      "code": "ult",
+      "order": 5,
+      "label": "Community Outcomes",
+      "altLabels": [
+        "Long-term outcome",
+        "Impact",
+        "Goal",
+        "Ultimate outcome"
+      ],
+      "gacEquivalent": "Ultimate Outcome",
+      "definition": "The long-term community change you contribute to but do not control alone.",
+      "wizardQuestion": "Describe the long-term community change you contribute to",
+      "helpText": "This is the big, long-term change in your community: fewer vacant storefronts, less poverty, a stronger local economy. You contribute to it alongside many others. You do not have to prove you caused it alone.",
+      "examples": [
+        "More businesses trading in the commercial district",
+        "More residents in stable, well-paying jobs"
+      ],
+      "commonMistakes": [
+        "Claiming this change as yours alone. Your program contributes to it; it does not control it."
+      ],
+      "soThatPrompt": null,
+      "indicatorGuidance": "Use public or secondary data to track long-term community conditions.",
+      "recommendedMax": 2,
+      "dataLevelIds": [
+        "L5"
+      ],
+      "allowIndicators": true
+    }
+  ]
+}

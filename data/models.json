@@ -1,0 +1,553 @@
+{
+  "schemaVersion": "3.0",
+  "models": [
+    {
+      "id": "model-fi-cap",
+      "title": "Financial Stability Coaching Program",
+      "sector": "financial-capability",
+      "isExample": true,
+      "rows": [
+        {
+          "id": "model-fi-cap-r1",
+          "levelId": "L1",
+          "text": "Run financial education workshops and one-on-one coaching that build budgeting skills.",
+          "assumption": "Participants who sign up will keep coming back for the full series of workshops and coaching.",
+          "from": [],
+          "indicatorIds": []
+        },
+        {
+          "id": "model-fi-cap-r2",
+          "levelId": "L1",
+          "text": "Walk participants through opening a bank account and keeping it active.",
+          "assumption": "Participants who agree to open an account will follow through and complete the paperwork with staff support.",
+          "from": [],
+          "indicatorIds": []
+        },
+        {
+          "id": "model-fi-cap-r3",
+          "levelId": "L2",
+          "text": "Participants attend the scheduled workshops and finish the assigned practice exercises.",
+          "assumption": "Participants who attend workshops will also complete the practice exercises rather than skipping them.",
+          "from": [
+            "model-fi-cap-r1"
+          ],
+          "indicatorIds": [
+            "fw-fin-out-013"
+          ]
+        },
+        {
+          "id": "model-fi-cap-r4",
+          "levelId": "L2",
+          "text": "Participants complete an account-opening appointment at a bank or credit union.",
+          "assumption": "The bank or credit union partner will approve most participants who show up for the appointment.",
+          "from": [
+            "model-fi-cap-r2"
+          ],
+          "indicatorIds": [
+            "fw-fin-out-018"
+          ]
+        },
+        {
+          "id": "model-fi-cap-r5",
+          "levelId": "L3",
+          "text": "Participants can articulate a concrete strategy for building a three-month emergency fund.",
+          "assumption": "Practicing budgeting exercises in the workshop is enough for participants to form a real savings plan.",
+          "from": [
+            "model-fi-cap-r3"
+          ],
+          "indicatorIds": [
+            "fw-fin-imm-013"
+          ]
+        },
+        {
+          "id": "model-fi-cap-r6",
+          "levelId": "L3",
+          "text": "Participants report feeling in control of their finances.",
+          "assumption": "Having an active bank account is enough on its own to change how in control participants feel.",
+          "from": [
+            "model-fi-cap-r4"
+          ],
+          "indicatorIds": [
+            "fw-fin-imm-022"
+          ]
+        },
+        {
+          "id": "model-fi-cap-r7",
+          "levelId": "L4",
+          "text": "Participants build and keep an emergency fund that covers a big, unexpected expense without new debt.",
+          "assumption": "Participants who can describe a savings strategy will actually follow it over the following months.",
+          "from": [
+            "model-fi-cap-r5"
+          ],
+          "indicatorIds": [
+            "fw-fin-int-011"
+          ]
+        },
+        {
+          "id": "model-fi-cap-r8",
+          "levelId": "L4",
+          "text": "Participants stop using high-cost alternative financial services to cover routine expenses.",
+          "assumption": "Participants who feel in control of their finances will choose the bank account over payday lenders and check cashers.",
+          "from": [
+            "model-fi-cap-r6"
+          ],
+          "indicatorIds": [
+            "fw-fin-int-010"
+          ]
+        },
+        {
+          "id": "model-fi-cap-r9",
+          "levelId": "L5",
+          "text": "More households in the community have enough savings to avoid liquid asset poverty.",
+          "assumption": "Enough participants build savings and leave high-cost services behind that the change shows up at the community level.",
+          "from": [
+            "model-fi-cap-r7",
+            "model-fi-cap-r8"
+          ],
+          "indicatorIds": [
+            "fw-fin-ult-007"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-ho-hom",
+      "title": "First-Time Homebuyer Readiness Program",
+      "sector": "housing-and-homeownership",
+      "isExample": true,
+      "rows": [
+        {
+          "id": "model-ho-hom-r1",
+          "levelId": "L1",
+          "text": "Teach a homebuyer readiness course covering budgeting, credit, and the closing process.",
+          "assumption": "Households that sign up for the course will attend enough sessions to finish it.",
+          "from": [],
+          "indicatorIds": []
+        },
+        {
+          "id": "model-ho-hom-r2",
+          "levelId": "L1",
+          "text": "Run a matched savings track that grows a household's down payment.",
+          "assumption": "Households enrolled in the savings track will have enough income to make regular contributions.",
+          "from": [],
+          "indicatorIds": []
+        },
+        {
+          "id": "model-ho-hom-r3",
+          "levelId": "L2",
+          "text": "Households complete a homebuyer readiness course before they start house hunting.",
+          "assumption": "Households who finish the course will remember and use what they learned when they start looking at homes.",
+          "from": [
+            "model-ho-hom-r1"
+          ],
+          "indicatorIds": [
+            "hh-own-out-001"
+          ]
+        },
+        {
+          "id": "model-ho-hom-r4",
+          "levelId": "L2",
+          "text": "Households build a down payment through a matched savings track.",
+          "assumption": "The matched savings track will grow the down payment fast enough to keep pace with rising home prices.",
+          "from": [
+            "model-ho-hom-r2"
+          ],
+          "indicatorIds": [
+            "hh-own-out-015"
+          ]
+        },
+        {
+          "id": "model-ho-hom-r5",
+          "levelId": "L3",
+          "text": "Households know exactly what they can afford before they start shopping.",
+          "assumption": "Households will apply the budgeting lessons from the course to their own finances before they start shopping.",
+          "from": [
+            "model-ho-hom-r3"
+          ],
+          "indicatorIds": [
+            "hh-own-imm-013"
+          ]
+        },
+        {
+          "id": "model-ho-hom-r6",
+          "levelId": "L3",
+          "text": "Households hit their down payment goal and are ready to buy.",
+          "assumption": "Households who reach their savings goal will also meet the other requirements lenders expect.",
+          "from": [
+            "model-ho-hom-r4"
+          ],
+          "indicatorIds": [
+            "hh-own-imm-015"
+          ]
+        },
+        {
+          "id": "model-ho-hom-r7",
+          "levelId": "L4",
+          "text": "Households close on a home after finishing homebuyer counseling.",
+          "assumption": "A household that knows its budget and has its down payment ready will find a home it can afford in the local market.",
+          "from": [
+            "model-ho-hom-r5",
+            "model-ho-hom-r6"
+          ],
+          "indicatorIds": [
+            "hh-own-int-001"
+          ]
+        },
+        {
+          "id": "model-ho-hom-r8",
+          "levelId": "L4",
+          "text": "Households keep their mortgage current after counseling ends.",
+          "assumption": "Households that understood their budget before buying will keep their income stable enough to make each mortgage payment.",
+          "from": [
+            "model-ho-hom-r5"
+          ],
+          "indicatorIds": [
+            "hh-own-int-014"
+          ]
+        },
+        {
+          "id": "model-ho-hom-r9",
+          "levelId": "L5",
+          "text": "More households in the community own their homes.",
+          "assumption": "Enough households complete the program and stay current on their mortgages to move the community homeownership rate.",
+          "from": [
+            "model-ho-hom-r7",
+            "model-ho-hom-r8"
+          ],
+          "indicatorIds": [
+            "hh-own-ult-001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-ne-rev",
+      "title": "Downtown Facade and Storefront Revitalization",
+      "sector": "neighborhood-revitalization",
+      "isExample": true,
+      "rows": [
+        {
+          "id": "model-ne-rev-r1",
+          "levelId": "L1",
+          "text": "Offer design assistance to property owners preparing facade improvement projects.",
+          "assumption": "Property owners are willing to work with the organization's design assistance for their facade projects.",
+          "from": [],
+          "indicatorIds": []
+        },
+        {
+          "id": "model-ne-rev-r2",
+          "levelId": "L1",
+          "text": "Connect prospective business owners with available storefronts in the commercial district.",
+          "assumption": "Prospective business owners are actively looking for storefronts in the commercial district.",
+          "from": [],
+          "indicatorIds": []
+        },
+        {
+          "id": "model-ne-rev-r3",
+          "levelId": "L2",
+          "text": "Property owners receive a facade improvement design plan.",
+          "assumption": "Property owners who receive a design plan see it as something they can act on.",
+          "from": [
+            "model-ne-rev-r1"
+          ],
+          "indicatorIds": [
+            "nr-rev-out-019"
+          ]
+        },
+        {
+          "id": "model-ne-rev-r4",
+          "levelId": "L2",
+          "text": "Prospective business owners have a published directory of available storefronts.",
+          "assumption": "Prospective business owners review the storefront directory the organization publishes.",
+          "from": [
+            "model-ne-rev-r2"
+          ],
+          "indicatorIds": [
+            "nr-rev-out-014"
+          ]
+        },
+        {
+          "id": "model-ne-rev-r5",
+          "levelId": "L3",
+          "text": "Property owners feel confident enough to start an improvement project after working with the organization.",
+          "assumption": "Feeling confident enough to start a project leads a property owner to actually begin one.",
+          "from": [
+            "model-ne-rev-r3"
+          ],
+          "indicatorIds": [
+            "nr-rev-imm-015"
+          ]
+        },
+        {
+          "id": "model-ne-rev-r6",
+          "levelId": "L3",
+          "text": "Entrepreneurs sign leases for storefronts the organization helps them find.",
+          "assumption": "An entrepreneur who signs a lease follows through on opening the business.",
+          "from": [
+            "model-ne-rev-r4"
+          ],
+          "indicatorIds": [
+            "nr-rev-imm-009"
+          ]
+        },
+        {
+          "id": "model-ne-rev-r7",
+          "levelId": "L4",
+          "text": "Property owners keep completed facade improvements in good repair.",
+          "assumption": "Property owners who start a facade project see it through to completion and then maintain it.",
+          "from": [
+            "model-ne-rev-r5"
+          ],
+          "indicatorIds": [
+            "nr-rev-int-018"
+          ]
+        },
+        {
+          "id": "model-ne-rev-r8",
+          "levelId": "L4",
+          "text": "New entrepreneurs open businesses in storefronts that were previously vacant.",
+          "assumption": "A signed lease turns into a business that actually opens its doors.",
+          "from": [
+            "model-ne-rev-r6"
+          ],
+          "indicatorIds": [
+            "nr-rev-int-003"
+          ]
+        },
+        {
+          "id": "model-ne-rev-r9",
+          "levelId": "L5",
+          "text": "The number of businesses operating in the commercial district grows.",
+          "assumption": "Well kept storefronts and newly opened businesses together make the district attractive enough to draw more businesses in.",
+          "from": [
+            "model-ne-rev-r7",
+            "model-ne-rev-r8"
+          ],
+          "indicatorIds": [
+            "nr-rev-ult-002"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-sm-sup",
+      "title": "Entrepreneur Mentoring and Microloan Program",
+      "sector": "small-business-support",
+      "isExample": true,
+      "rows": [
+        {
+          "id": "model-sm-sup-r1",
+          "levelId": "L1",
+          "text": "Match local entrepreneurs with experienced volunteer mentors for ongoing guidance.",
+          "assumption": "Volunteer mentors have the time and expertise to commit to ongoing guidance for their matched entrepreneur.",
+          "from": [],
+          "indicatorIds": []
+        },
+        {
+          "id": "model-sm-sup-r2",
+          "levelId": "L1",
+          "text": "Make microloans and small capital grants to local small businesses.",
+          "assumption": "The organization has enough loan capital available to fund every qualified applicant.",
+          "from": [],
+          "indicatorIds": []
+        },
+        {
+          "id": "model-sm-sup-r3",
+          "levelId": "L2",
+          "text": "Local entrepreneurs are matched with a volunteer business mentor through the program.",
+          "assumption": "The mentor and entrepreneur build a working relationship that continues past the initial match.",
+          "from": [
+            "model-sm-sup-r1"
+          ],
+          "indicatorIds": [
+            "sb-ent-out-015"
+          ]
+        },
+        {
+          "id": "model-sm-sup-r4",
+          "levelId": "L2",
+          "text": "Local businesses receive a microloan or capital grant through the program.",
+          "assumption": "The business uses the loan for its intended purpose rather than for unrelated expenses.",
+          "from": [
+            "model-sm-sup-r2"
+          ],
+          "indicatorIds": [
+            "sb-ent-out-022"
+          ]
+        },
+        {
+          "id": "model-sm-sup-r5",
+          "levelId": "L3",
+          "text": "Small business owners gain new skills in financial management.",
+          "assumption": "The entrepreneur applies the financial management skills learned to their actual business decisions.",
+          "from": [
+            "model-sm-sup-r3"
+          ],
+          "indicatorIds": [
+            "sb-ent-imm-011"
+          ]
+        },
+        {
+          "id": "model-sm-sup-r6",
+          "levelId": "L3",
+          "text": "Underserved entrepreneurs access capital through the organization's loan and grant program.",
+          "assumption": "The entrepreneur invests the capital in activities that grow the business rather than covering existing debt.",
+          "from": [
+            "model-sm-sup-r4"
+          ],
+          "indicatorIds": [
+            "sb-ent-imm-012"
+          ]
+        },
+        {
+          "id": "model-sm-sup-r7",
+          "levelId": "L4",
+          "text": "Mentored entrepreneurs use their volunteer mentors' guidance as they run their business.",
+          "assumption": "Applying the mentor's guidance leads to better business decisions and outcomes.",
+          "from": [
+            "model-sm-sup-r5"
+          ],
+          "indicatorIds": [
+            "sb-ent-int-015"
+          ]
+        },
+        {
+          "id": "model-sm-sup-r8",
+          "levelId": "L4",
+          "text": "Small business owners use their loan or grant funds to grow their business.",
+          "assumption": "The funding is enough, and local demand is strong enough, for the investment to translate into business growth.",
+          "from": [
+            "model-sm-sup-r6"
+          ],
+          "indicatorIds": [
+            "sb-ent-int-012"
+          ]
+        },
+        {
+          "id": "model-sm-sup-r9",
+          "levelId": "L5",
+          "text": "The community has a growing base of small businesses.",
+          "assumption": "New business growth continues even as some existing businesses close or relocate.",
+          "from": [
+            "model-sm-sup-r7",
+            "model-sm-sup-r8"
+          ],
+          "indicatorIds": [
+            "sb-ent-ult-011"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-wo-emp",
+      "title": "Job Training and Placement Program",
+      "sector": "workforce-and-employment",
+      "isExample": true,
+      "rows": [
+        {
+          "id": "model-wo-emp-r1",
+          "levelId": "L1",
+          "text": "Run job readiness and occupational training programs for adults seeking employment.",
+          "assumption": "Adults who need work skills will enroll in the training program and stay with it long enough to finish.",
+          "from": [],
+          "indicatorIds": []
+        },
+        {
+          "id": "model-wo-emp-r2",
+          "levelId": "L1",
+          "text": "Match participants to open positions through direct job placement services.",
+          "assumption": "Employer partners have open positions that fit participants' skills and are willing to hire program graduates.",
+          "from": [],
+          "indicatorIds": []
+        },
+        {
+          "id": "model-wo-emp-r3",
+          "levelId": "L2",
+          "text": "Participants complete job readiness training and occupational skills coursework.",
+          "assumption": "Participants who complete the coursework have actually learned the material well enough to show it later.",
+          "from": [
+            "model-wo-emp-r1"
+          ],
+          "indicatorIds": [
+            "wf-emp-out-011"
+          ]
+        },
+        {
+          "id": "model-wo-emp-r4",
+          "levelId": "L2",
+          "text": "Participants start a job secured through the program's placement services.",
+          "assumption": "The job participants start is a real fit that pays enough to keep them motivated to stay.",
+          "from": [
+            "model-wo-emp-r2"
+          ],
+          "indicatorIds": [
+            "wf-emp-out-014"
+          ]
+        },
+        {
+          "id": "model-wo-emp-r5",
+          "levelId": "L3",
+          "text": "Participants demonstrate an occupational skill on a structured assessment.",
+          "assumption": "Demonstrating a skill on an assessment means participants can use that skill reliably on the job.",
+          "from": [
+            "model-wo-emp-r3"
+          ],
+          "indicatorIds": [
+            "wf-emp-imm-011"
+          ]
+        },
+        {
+          "id": "model-wo-emp-r6",
+          "levelId": "L3",
+          "text": "Participants attain a recognized credential or industry certification.",
+          "assumption": "Local employers recognize and value the credential enough to factor it into hiring and retention decisions.",
+          "from": [
+            "model-wo-emp-r3"
+          ],
+          "indicatorIds": [
+            "wf-emp-imm-012"
+          ]
+        },
+        {
+          "id": "model-wo-emp-r7",
+          "levelId": "L4",
+          "text": "Participants report earning a higher hourly wage than at placement.",
+          "assumption": "The skill participants demonstrated is one their employer pays more for once they have proven it on the job.",
+          "from": [
+            "model-wo-emp-r4",
+            "model-wo-emp-r5"
+          ],
+          "indicatorIds": [
+            "wf-emp-int-012"
+          ]
+        },
+        {
+          "id": "model-wo-emp-r8",
+          "levelId": "L4",
+          "text": "Participants remain employed in the same job across multiple quarters.",
+          "assumption": "Participants who hold a recognized credential are less likely to be let go or to leave the job they started.",
+          "from": [
+            "model-wo-emp-r4",
+            "model-wo-emp-r6"
+          ],
+          "indicatorIds": [
+            "wf-emp-int-011"
+          ]
+        },
+        {
+          "id": "model-wo-emp-r9",
+          "levelId": "L5",
+          "text": "Local median earnings rise across the working-age population.",
+          "assumption": "Enough participants earn higher wages and stay employed each year to move the community's overall earnings trend.",
+          "from": [
+            "model-wo-emp-r7",
+            "model-wo-emp-r8"
+          ],
+          "indicatorIds": [
+            "wf-emp-ult-013"
+          ]
+        }
+      ]
+    }
+  ]
+}

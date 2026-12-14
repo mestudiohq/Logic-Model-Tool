@@ -1,0 +1,1707 @@
+{
+  "schemaVersion": "3.0",
+  "note": "Statements and indicators for the Logic Model Builder.",
+  "statements": [
+    {
+      "id": "stmt-sb-out-101",
+      "levelId": "L2",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Minority-owned businesses in the community get one-on-one coaching and technical help through the program."
+    },
+    {
+      "id": "stmt-sb-out-112",
+      "levelId": "L2",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Local entrepreneurs complete a business plan through the organization's coaching program."
+    },
+    {
+      "id": "stmt-sb-imm-102",
+      "levelId": "L3",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Small business owners gain new skills in financial management."
+    },
+    {
+      "id": "stmt-sb-imm-103",
+      "levelId": "L3",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Underserved entrepreneurs access capital through the organization's loan and grant program."
+    },
+    {
+      "id": "stmt-sb-int-101",
+      "levelId": "L4",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Local entrepreneurs launch and operate new small businesses in the community."
+    },
+    {
+      "id": "stmt-sb-int-102",
+      "levelId": "L4",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Small business owners use their loan or grant funds to grow their business."
+    },
+    {
+      "id": "stmt-sb-ult-101",
+      "levelId": "L5",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "The community has a growing base of small businesses."
+    },
+    {
+      "id": "stmt-sb-ult-102",
+      "levelId": "L5",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Employment at small businesses in the community grows."
+    },
+    {
+      "id": "stmt-sb-act-101",
+      "levelId": "L1",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Match local entrepreneurs with experienced volunteer mentors for ongoing guidance."
+    },
+    {
+      "id": "stmt-sb-act-102",
+      "levelId": "L1",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Help small businesses prepare to bid on contracts through procurement-readiness assistance."
+    },
+    {
+      "id": "stmt-sb-act-103",
+      "levelId": "L1",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Run peer learning groups where small business owners share knowledge and advice."
+    },
+    {
+      "id": "stmt-sb-out-102",
+      "levelId": "L2",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Women-owned businesses in the community get technical help and coaching through the program."
+    },
+    {
+      "id": "stmt-sb-act-104",
+      "levelId": "L1",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Make business retention and expansion visits to existing local business owners."
+    },
+    {
+      "id": "stmt-sb-out-103",
+      "levelId": "L2",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Local entrepreneurs and business owners join peer learning groups and networking sessions the organization runs."
+    },
+    {
+      "id": "stmt-sb-imm-104",
+      "levelId": "L3",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Local entrepreneurs become loan-ready and prepared to apply for outside financing."
+    },
+    {
+      "id": "stmt-sb-imm-105",
+      "levelId": "L3",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Local businesses become ready to bid on contracts after completing procurement-readiness assistance."
+    },
+    {
+      "id": "stmt-sb-int-103",
+      "levelId": "L4",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Assisted business owners say their business is their main source of household income."
+    },
+    {
+      "id": "stmt-sb-int-104",
+      "levelId": "L4",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Existing local businesses keep or grow their operations after getting retention and expansion help."
+    },
+    {
+      "id": "stmt-sb-int-105",
+      "levelId": "L4",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Mentored entrepreneurs use their volunteer mentors' guidance as they run their business."
+    },
+    {
+      "id": "stmt-sb-ult-104",
+      "levelId": "L5",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Fewer small businesses in the community close each year."
+    },
+    {
+      "id": "stmt-sb-act-105",
+      "levelId": "L1",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Deliver training workshops for local entrepreneurs and business owners."
+    },
+    {
+      "id": "stmt-sb-act-106",
+      "levelId": "L1",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Provide one-on-one consulting to local business owners and entrepreneurs."
+    },
+    {
+      "id": "stmt-sb-act-107",
+      "levelId": "L1",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Make microloans and small capital grants to local small businesses."
+    },
+    {
+      "id": "stmt-sb-act-108",
+      "levelId": "L1",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Provide digital and e-commerce technical assistance to local businesses."
+    },
+    {
+      "id": "stmt-sb-out-104",
+      "levelId": "L2",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Local businesses receive procurement-readiness assistance to prepare for contract bidding."
+    },
+    {
+      "id": "stmt-sb-out-105",
+      "levelId": "L2",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Local entrepreneurs are matched with a volunteer business mentor through the program."
+    },
+    {
+      "id": "stmt-sb-out-106",
+      "levelId": "L2",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Local entrepreneurs and early-stage businesses use the incubator or co-working space the organization runs."
+    },
+    {
+      "id": "stmt-sb-out-107",
+      "levelId": "L2",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Local business owners receive succession planning assistance through the program."
+    },
+    {
+      "id": "stmt-sb-out-108",
+      "levelId": "L2",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Local businesses receive digital and e-commerce assistance through the program."
+    },
+    {
+      "id": "stmt-sb-out-109",
+      "levelId": "L2",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Local businesses receive licensing and permitting navigation assistance through the program."
+    },
+    {
+      "id": "stmt-sb-imm-106",
+      "levelId": "L3",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Local business owners obtain required business licenses and registrations with program support."
+    },
+    {
+      "id": "stmt-sb-out-113",
+      "levelId": "L2",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Local business owners complete a succession or ownership-transition plan through program assistance."
+    },
+    {
+      "id": "stmt-sb-int-111",
+      "levelId": "L4",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Assisted businesses launch or upgrade an online sales channel through the program."
+    },
+    {
+      "id": "stmt-sb-int-106",
+      "levelId": "L4",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Assisted businesses remain open and operating one year after completing the program."
+    },
+    {
+      "id": "stmt-sb-int-107",
+      "levelId": "L4",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Assisted business owners hire new paid staff after receiving program assistance."
+    },
+    {
+      "id": "stmt-sb-int-108",
+      "levelId": "L4",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Assisted businesses grow their sales or revenue after receiving program assistance."
+    },
+    {
+      "id": "stmt-sb-ult-105",
+      "levelId": "L5",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "The number of self-employed entrepreneurs in the community grows."
+    },
+    {
+      "id": "stmt-sb-ult-106",
+      "levelId": "L5",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "More establishments of small firms open across the local economy each year."
+    },
+    {
+      "id": "stmt-sb-act-109",
+      "levelId": "L1",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Operate incubator or co-working space where early-stage businesses can locate their operations."
+    },
+    {
+      "id": "stmt-sb-act-110",
+      "levelId": "L1",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Help local business owners navigate licensing and permitting requirements."
+    },
+    {
+      "id": "stmt-sb-out-110",
+      "levelId": "L2",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Local business owners receive a retention and expansion visit from the program."
+    },
+    {
+      "id": "stmt-sb-out-111",
+      "levelId": "L2",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Local businesses receive a microloan or capital grant through the program."
+    },
+    {
+      "id": "stmt-sb-imm-109",
+      "levelId": "L3",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Local business owners become ready to transfer ownership of their business."
+    },
+    {
+      "id": "stmt-sb-imm-110",
+      "levelId": "L3",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Local entrepreneurs gain peer contacts they can call on for business advice."
+    },
+    {
+      "id": "stmt-sb-int-109",
+      "levelId": "L4",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Business owners complete the transfer of ownership of their business."
+    },
+    {
+      "id": "stmt-sb-int-110",
+      "levelId": "L4",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Businesses graduate from incubator or co-working space into their own independent location."
+    },
+    {
+      "id": "stmt-sb-ult-108",
+      "levelId": "L5",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "Total payroll paid by small businesses in the community increases."
+    },
+    {
+      "id": "stmt-sb-ult-109",
+      "levelId": "L5",
+      "sector": "small-business-support",
+      "subSector": "Small business support",
+      "text": "The average number of employees at small businesses in the community increases."
+    },
+    {
+      "id": "stmt-nr-act-101",
+      "levelId": "L1",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Run volunteer cleanup days for vacant lots in the commercial district."
+    },
+    {
+      "id": "stmt-nr-act-102",
+      "levelId": "L1",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Connect prospective business owners with available storefronts in the commercial district."
+    },
+    {
+      "id": "stmt-nr-act-103",
+      "levelId": "L1",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Recruit and train volunteers to serve on the program's committees."
+    },
+    {
+      "id": "stmt-nr-act-104",
+      "levelId": "L1",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Host seasonal promotion events in the commercial district."
+    },
+    {
+      "id": "stmt-nr-out-101",
+      "levelId": "L2",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Vacant and run-down buildings in the district are rehabilitated and put back to use."
+    },
+    {
+      "id": "stmt-nr-out-102",
+      "levelId": "L2",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Shoppers and visitors attend the district's promotion events."
+    },
+    {
+      "id": "stmt-nr-act-105",
+      "levelId": "L1",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Track and log the hours volunteers contribute to the program."
+    },
+    {
+      "id": "stmt-nr-act-106",
+      "levelId": "L1",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Complete a walking inventory of every storefront in the commercial district."
+    },
+    {
+      "id": "stmt-nr-out-103",
+      "levelId": "L2",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "New housing units stand completed on formerly blighted parcels."
+    },
+    {
+      "id": "stmt-nr-out-104",
+      "levelId": "L2",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Prospective business owners have a published directory of available storefronts."
+    },
+    {
+      "id": "stmt-nr-imm-101",
+      "levelId": "L3",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Property owners in the district learn about rehab funding options through the organization's outreach."
+    },
+    {
+      "id": "stmt-nr-int-101",
+      "levelId": "L4",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Merchants in the district engage actively in the organization's promotion planning committee."
+    },
+    {
+      "id": "stmt-nr-out-105",
+      "levelId": "L2",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "The district organization completes a written revitalization strategy for the commercial district."
+    },
+    {
+      "id": "stmt-nr-imm-111",
+      "levelId": "L3",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Business and property owners enroll in the organization's facade improvement program."
+    },
+    {
+      "id": "stmt-nr-imm-102",
+      "levelId": "L3",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "The organization reaches the milestones required for state revitalization program certification."
+    },
+    {
+      "id": "stmt-nr-int-102",
+      "levelId": "L4",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Property owners invest their own money in rehabilitating buildings in the district."
+    },
+    {
+      "id": "stmt-nr-int-103",
+      "levelId": "L4",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "New entrepreneurs open businesses in storefronts that were previously vacant."
+    },
+    {
+      "id": "stmt-nr-int-104",
+      "levelId": "L4",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Merchants participate regularly in district promotion events."
+    },
+    {
+      "id": "stmt-nr-int-105",
+      "levelId": "L4",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Residents keep coming back to volunteer with the program."
+    },
+    {
+      "id": "stmt-nr-int-106",
+      "levelId": "L4",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Families purchase newly built homes on formerly blighted parcels."
+    },
+    {
+      "id": "stmt-nr-ult-101",
+      "levelId": "L5",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "The commercial district's vacancy rate declines."
+    },
+    {
+      "id": "stmt-nr-ult-102",
+      "levelId": "L5",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "The number of businesses operating in the commercial district grows."
+    },
+    {
+      "id": "stmt-nr-ult-103",
+      "levelId": "L5",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Foot traffic in the commercial district increases."
+    },
+    {
+      "id": "stmt-nr-ult-104",
+      "levelId": "L5",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Residents feel safer in the commercial district."
+    },
+    {
+      "id": "stmt-nr-act-107",
+      "levelId": "L1",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Clear and stabilize blighted parcels in the commercial district."
+    },
+    {
+      "id": "stmt-nr-act-108",
+      "levelId": "L1",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Run a home repair program for homeowners in the district."
+    },
+    {
+      "id": "stmt-nr-out-107",
+      "levelId": "L2",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Streetscape and public space improvements, like lighting, benches, and signs, are installed along the corridor."
+    },
+    {
+      "id": "stmt-nr-out-108",
+      "levelId": "L2",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Blighted parcels in the district are cleared and made safe."
+    },
+    {
+      "id": "stmt-nr-out-109",
+      "levelId": "L2",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Homeowners receive a completed home repair through the program."
+    },
+    {
+      "id": "stmt-nr-imm-103",
+      "levelId": "L3",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Merchants in the district can name at least one resource the organization offers them."
+    },
+    {
+      "id": "stmt-nr-imm-104",
+      "levelId": "L3",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Property owners feel confident enough to start an improvement project after working with the organization."
+    },
+    {
+      "id": "stmt-nr-imm-105",
+      "levelId": "L3",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Residents reached by the organization's outreach know about its programs or events."
+    },
+    {
+      "id": "stmt-nr-imm-106",
+      "levelId": "L3",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Property owners gain access to funding for their improvement projects."
+    },
+    {
+      "id": "stmt-nr-imm-107",
+      "levelId": "L3",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Homeowners receive approved funding for their repair project."
+    },
+    {
+      "id": "stmt-nr-imm-108",
+      "levelId": "L3",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Entrepreneurs sign leases for storefronts the organization helps them find."
+    },
+    {
+      "id": "stmt-nr-int-107",
+      "levelId": "L4",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Merchants in the district pay dues or sponsor events to keep the organization's programs running."
+    },
+    {
+      "id": "stmt-nr-int-108",
+      "levelId": "L4",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Homes repaired with the program's help remain standing and in use."
+    },
+    {
+      "id": "stmt-nr-ult-105",
+      "levelId": "L5",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Property values rise across the district."
+    },
+    {
+      "id": "stmt-nr-ult-106",
+      "levelId": "L5",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Private investment in the district's buildings grows."
+    },
+    {
+      "id": "stmt-nr-ult-107",
+      "levelId": "L5",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Job growth occurs among businesses in the district."
+    },
+    {
+      "id": "stmt-nr-act-109",
+      "levelId": "L1",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Offer design assistance to property owners preparing facade improvement projects."
+    },
+    {
+      "id": "stmt-nr-act-110",
+      "levelId": "L1",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Conduct safety walks to document crime and safety conditions in the district."
+    },
+    {
+      "id": "stmt-nr-out-110",
+      "levelId": "L2",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Property owners receive a facade improvement design plan."
+    },
+    {
+      "id": "stmt-nr-out-111",
+      "levelId": "L2",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Volunteers complete orientation and training for program committees."
+    },
+    {
+      "id": "stmt-nr-imm-109",
+      "levelId": "L3",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Merchants gain marketing skills needed to promote their businesses during district events."
+    },
+    {
+      "id": "stmt-nr-imm-110",
+      "levelId": "L3",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Volunteers gain the skills needed to serve effectively on program committees."
+    },
+    {
+      "id": "stmt-nr-int-109",
+      "levelId": "L4",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Property owners keep completed facade improvements in good repair."
+    },
+    {
+      "id": "stmt-nr-int-110",
+      "levelId": "L4",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Property owners bring their buildings into compliance with local codes."
+    },
+    {
+      "id": "stmt-nr-ult-108",
+      "levelId": "L5",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "Reported crime incidents in the district decline over time."
+    },
+    {
+      "id": "stmt-nr-ult-109",
+      "levelId": "L5",
+      "sector": "neighborhood-revitalization",
+      "subSector": "Neighborhood revitalization",
+      "text": "The number of properties in code violation across the district declines."
+    },
+    {
+      "id": "stmt-fw-act-101",
+      "levelId": "L1",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Run financial education workshops and one-on-one coaching that build budgeting skills."
+    },
+    {
+      "id": "stmt-fw-act-102",
+      "levelId": "L1",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Make credit-repair referrals and work with participants on reducing high-interest debt."
+    },
+    {
+      "id": "stmt-fw-act-103",
+      "levelId": "L1",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Walk participants through opening a bank account and keeping it active."
+    },
+    {
+      "id": "stmt-fw-act-104",
+      "levelId": "L1",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Use a standard financial wellbeing assessment and tailor each participant's coaching to the result."
+    },
+    {
+      "id": "stmt-fw-act-105",
+      "levelId": "L1",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Run community outreach events and connect people to financial services."
+    },
+    {
+      "id": "stmt-fw-out-101",
+      "levelId": "L2",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants complete the financial readiness curriculum and attend their scheduled coaching sessions."
+    },
+    {
+      "id": "stmt-fw-out-102",
+      "levelId": "L2",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants complete the financial capability assessment and get coaching on budgeting and savings."
+    },
+    {
+      "id": "stmt-fw-out-103",
+      "levelId": "L2",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants attend the scheduled workshops and finish the assigned practice exercises."
+    },
+    {
+      "id": "stmt-fw-out-104",
+      "levelId": "L2",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants finish their savings goal setting exercises with a coach."
+    },
+    {
+      "id": "stmt-fw-imm-101",
+      "levelId": "L3",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants understand their credit standing and the steps to get affordable capital."
+    },
+    {
+      "id": "stmt-fw-imm-102",
+      "levelId": "L3",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants know which local financial institution will open a checking account for them."
+    },
+    {
+      "id": "stmt-fw-imm-103",
+      "levelId": "L3",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants can articulate a concrete strategy for building a three-month emergency fund."
+    },
+    {
+      "id": "stmt-fw-imm-104",
+      "levelId": "L3",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants can explain what affects their credit score and how to check it for errors."
+    },
+    {
+      "id": "stmt-fw-imm-111",
+      "levelId": "L3",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants understand their current financial standing."
+    },
+    {
+      "id": "stmt-fw-imm-112",
+      "levelId": "L3",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants report increased confidence in managing a financial emergency."
+    },
+    {
+      "id": "stmt-fw-imm-113",
+      "levelId": "L3",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants report feeling in control of their finances."
+    },
+    {
+      "id": "stmt-fw-imm-114",
+      "levelId": "L3",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants report being able to handle an unexpected expense."
+    },
+    {
+      "id": "stmt-fw-int-103",
+      "levelId": "L4",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants build and keep an emergency fund that covers a big, unexpected expense without new debt."
+    },
+    {
+      "id": "stmt-fw-int-104",
+      "levelId": "L4",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants keep an automatic savings deposit going and build savings month after month."
+    },
+    {
+      "id": "stmt-fw-int-105",
+      "levelId": "L4",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants cover routine costs without borrowing."
+    },
+    {
+      "id": "stmt-fw-ult-103",
+      "levelId": "L5",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Fewer households in the community live in poverty."
+    },
+    {
+      "id": "stmt-fw-int-106",
+      "levelId": "L4",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants opened and maintained active bank accounts."
+    },
+    {
+      "id": "stmt-fw-int-107",
+      "levelId": "L4",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants keep a household budget and adjust it when income or expenses change."
+    },
+    {
+      "id": "stmt-fw-act-106",
+      "levelId": "L1",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Screen participants for public benefit eligibility and prepare their enrollment applications."
+    },
+    {
+      "id": "stmt-fw-act-107",
+      "levelId": "L1",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Prepare tax returns for participants and connect them to refundable credits."
+    },
+    {
+      "id": "stmt-fw-act-108",
+      "levelId": "L1",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Give financial coaching to participants facing a job loss, medical crisis, or other major life event."
+    },
+    {
+      "id": "stmt-fw-out-105",
+      "levelId": "L2",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants complete a benefits screening and get a list of programs they may qualify for."
+    },
+    {
+      "id": "stmt-fw-out-106",
+      "levelId": "L2",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants have a tax return prepared and filed during the reporting period."
+    },
+    {
+      "id": "stmt-fw-out-107",
+      "levelId": "L2",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants attend a session on debt collection and predatory lending."
+    },
+    {
+      "id": "stmt-fw-out-108",
+      "levelId": "L2",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants complete a consumer fraud protection workshop."
+    },
+    {
+      "id": "stmt-fw-out-109",
+      "levelId": "L2",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants receive coaching on the cost of alternative financial services."
+    },
+    {
+      "id": "stmt-fw-imm-106",
+      "levelId": "L3",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants know which public benefits they qualify for after a screening."
+    },
+    {
+      "id": "stmt-fw-imm-107",
+      "levelId": "L3",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants understand which tax credits apply to their household after filing a return."
+    },
+    {
+      "id": "stmt-fw-imm-108",
+      "levelId": "L3",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants can describe their rights and spot the warning signs of a predatory loan."
+    },
+    {
+      "id": "stmt-fw-int-108",
+      "levelId": "L4",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants stop using high-cost alternative financial services to cover routine expenses."
+    },
+    {
+      "id": "stmt-fw-ult-105",
+      "levelId": "L5",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Fewer households in the community carry zero net worth."
+    },
+    {
+      "id": "stmt-fw-ult-106",
+      "levelId": "L5",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "More households in the community have enough savings to avoid liquid asset poverty."
+    },
+    {
+      "id": "stmt-fw-act-109",
+      "levelId": "L1",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Help participants choose a bank account with low or no fees."
+    },
+    {
+      "id": "stmt-fw-act-110",
+      "levelId": "L1",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Run workshops on consumer fraud protection and predatory lending warning signs."
+    },
+    {
+      "id": "stmt-fw-out-110",
+      "levelId": "L2",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants receive a written debt repayment plan from a coaching session."
+    },
+    {
+      "id": "stmt-fw-out-111",
+      "levelId": "L2",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants complete an account-opening appointment at a bank or credit union."
+    },
+    {
+      "id": "stmt-fw-imm-109",
+      "levelId": "L3",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants gain confidence in their ability to reach a financial goal."
+    },
+    {
+      "id": "stmt-fw-imm-110",
+      "levelId": "L3",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants understand the costs and risks of buy now, pay later plans."
+    },
+    {
+      "id": "stmt-fw-int-109",
+      "levelId": "L4",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants pay their bills on time each month."
+    },
+    {
+      "id": "stmt-fw-int-110",
+      "levelId": "L4",
+      "sector": "financial-capability",
+      "subSector": "Financial capability",
+      "text": "Participants contribute regularly to a retirement savings account."
+    },
+    {
+      "id": "stmt-wf-act-101",
+      "levelId": "L1",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Run job readiness and occupational training programs for adults seeking employment."
+    },
+    {
+      "id": "stmt-wf-act-102",
+      "levelId": "L1",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Place participants in paid work experience and work-based learning opportunities."
+    },
+    {
+      "id": "stmt-wf-act-103",
+      "levelId": "L1",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Match participants to open positions through direct job placement services."
+    },
+    {
+      "id": "stmt-wf-act-104",
+      "levelId": "L1",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Build employer and sector partnerships that create a steady supply of local job openings."
+    },
+    {
+      "id": "stmt-wf-act-105",
+      "levelId": "L1",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Run a transportation program that gets participants to work and training on time."
+    },
+    {
+      "id": "stmt-wf-act-106",
+      "levelId": "L1",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Supply tools and work clothing participants need to start a new job."
+    },
+    {
+      "id": "stmt-wf-act-107",
+      "levelId": "L1",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Cover childcare costs so participants can attend training and work."
+    },
+    {
+      "id": "stmt-wf-act-108",
+      "levelId": "L1",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Connect participants who earn a credential to the body that issued it."
+    },
+    {
+      "id": "stmt-wf-out-101",
+      "levelId": "L2",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants complete job readiness training and occupational skills coursework."
+    },
+    {
+      "id": "stmt-wf-out-102",
+      "levelId": "L2",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants complete a paid work experience placement with a host employer."
+    },
+    {
+      "id": "stmt-wf-out-103",
+      "levelId": "L2",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants sit for job interviews arranged through employer partners."
+    },
+    {
+      "id": "stmt-wf-out-104",
+      "levelId": "L2",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants start a job secured through the program's placement services."
+    },
+    {
+      "id": "stmt-wf-out-105",
+      "levelId": "L2",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants receive supportive services such as transportation, tools, or childcare."
+    },
+    {
+      "id": "stmt-wf-out-106",
+      "levelId": "L2",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants finish an individual employment plan with program staff."
+    },
+    {
+      "id": "stmt-wf-out-107",
+      "levelId": "L2",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants receive job leads sourced through employer partners."
+    },
+    {
+      "id": "stmt-wf-out-108",
+      "levelId": "L2",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants complete a job-readiness assessment at intake."
+    },
+    {
+      "id": "stmt-wf-out-109",
+      "levelId": "L2",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants log work experience hours at a partner employer."
+    },
+    {
+      "id": "stmt-wf-imm-101",
+      "levelId": "L3",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants demonstrate an occupational skill on a structured assessment."
+    },
+    {
+      "id": "stmt-wf-imm-102",
+      "levelId": "L3",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants make measurable skill gains while still enrolled in training."
+    },
+    {
+      "id": "stmt-wf-imm-103",
+      "levelId": "L3",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants attain a recognized credential or industry certification."
+    },
+    {
+      "id": "stmt-wf-imm-104",
+      "levelId": "L3",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants meet the threshold to be assessed as job-ready."
+    },
+    {
+      "id": "stmt-wf-imm-105",
+      "levelId": "L3",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants connect with an employer willing to consider them for hire."
+    },
+    {
+      "id": "stmt-wf-imm-106",
+      "levelId": "L3",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants connect with the body that issues their target credential."
+    },
+    {
+      "id": "stmt-wf-imm-107",
+      "levelId": "L3",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants complete every competency their training curriculum requires."
+    },
+    {
+      "id": "stmt-wf-imm-108",
+      "levelId": "L3",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants earn a credential listed in a national credential registry."
+    },
+    {
+      "id": "stmt-wf-int-101",
+      "levelId": "L4",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants remain employed in the same job across multiple quarters."
+    },
+    {
+      "id": "stmt-wf-int-102",
+      "levelId": "L4",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants keep their placement job past the second quarter after exit."
+    },
+    {
+      "id": "stmt-wf-int-103",
+      "levelId": "L4",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants report earning a higher hourly wage than at placement."
+    },
+    {
+      "id": "stmt-wf-int-104",
+      "levelId": "L4",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants advance to greater responsibility with their placement employer."
+    },
+    {
+      "id": "stmt-wf-int-105",
+      "levelId": "L4",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants return to complete an additional credential after their first."
+    },
+    {
+      "id": "stmt-wf-int-106",
+      "levelId": "L4",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants report working stable, predictable hours at their placement job."
+    },
+    {
+      "id": "stmt-wf-int-107",
+      "levelId": "L4",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants report having employer-provided benefits at their placement job."
+    },
+    {
+      "id": "stmt-wf-int-108",
+      "levelId": "L4",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants remain on the payroll past ninety days, confirmed by the employer."
+    },
+    {
+      "id": "stmt-wf-ult-101",
+      "levelId": "L5",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "The local unemployment rate falls over time."
+    },
+    {
+      "id": "stmt-wf-ult-102",
+      "levelId": "L5",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "The local labor force participation rate rises over time."
+    },
+    {
+      "id": "stmt-wf-ult-103",
+      "levelId": "L5",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Local median earnings rise across the working-age population."
+    },
+    {
+      "id": "stmt-wf-ult-104",
+      "levelId": "L5",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Local employers add net new jobs across the region's key industries."
+    },
+    {
+      "id": "stmt-wf-ult-105",
+      "levelId": "L5",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Median earnings for local workers rise over time."
+    },
+    {
+      "id": "stmt-wf-ult-106",
+      "levelId": "L5",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Job turnover in the local labor market holds steady or declines."
+    },
+    {
+      "id": "stmt-wf-ult-107",
+      "levelId": "L5",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Young adults in the community find work at a rising rate."
+    },
+    {
+      "id": "stmt-wf-act-109",
+      "levelId": "L1",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Provide coaching and check-ins to participants after they start a new job."
+    },
+    {
+      "id": "stmt-wf-act-110",
+      "levelId": "L1",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Teach basic computer and software skills through hands-on training sessions."
+    },
+    {
+      "id": "stmt-wf-out-110",
+      "levelId": "L2",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants complete a digital skills training course."
+    },
+    {
+      "id": "stmt-wf-out-111",
+      "levelId": "L2",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants attend coaching check-ins held after they start a new job."
+    },
+    {
+      "id": "stmt-wf-imm-109",
+      "levelId": "L3",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants connect with a partner provider that addresses a barrier to employment."
+    },
+    {
+      "id": "stmt-wf-imm-110",
+      "levelId": "L3",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants demonstrate basic computer skills on a structured skills assessment."
+    },
+    {
+      "id": "stmt-wf-int-109",
+      "levelId": "L4",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants report having a say in workplace decisions that affect them."
+    },
+    {
+      "id": "stmt-wf-int-110",
+      "levelId": "L4",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Participants report their employer treats them with respect."
+    },
+    {
+      "id": "stmt-wf-ult-108",
+      "levelId": "L5",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "The share of the working-age population that is employed rises over time."
+    },
+    {
+      "id": "stmt-wf-ult-109",
+      "levelId": "L5",
+      "sector": "workforce-and-employment",
+      "subSector": "Workforce and employment",
+      "text": "Local employers hire new workers at a rising rate each quarter."
+    },
+    {
+      "id": "stmt-hh-act-101",
+      "levelId": "L1",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Teach a homebuyer readiness course covering budgeting, credit, and the closing process."
+    },
+    {
+      "id": "stmt-hh-act-102",
+      "levelId": "L1",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Meet one-on-one with households to build a housing budget that fits their income."
+    },
+    {
+      "id": "stmt-hh-act-103",
+      "levelId": "L1",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Run a matched savings track that grows a household's down payment."
+    },
+    {
+      "id": "stmt-hh-act-104",
+      "levelId": "L1",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Connect households to mortgage lenders and credit partners."
+    },
+    {
+      "id": "stmt-hh-act-105",
+      "levelId": "L1",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Repair and rehabilitate homes for owner households who cannot afford the work themselves."
+    },
+    {
+      "id": "stmt-hh-act-106",
+      "levelId": "L1",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Teach a rental workshop on tenant rights, lease terms, and rent assistance."
+    },
+    {
+      "id": "stmt-hh-act-107",
+      "levelId": "L1",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Represent tenants in eviction court and negotiate directly with landlords."
+    },
+    {
+      "id": "stmt-hh-act-108",
+      "levelId": "L1",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Enforce the resale formula that keeps a home affordable for its next buyer."
+    },
+    {
+      "id": "stmt-hh-out-101",
+      "levelId": "L2",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Households complete a homebuyer readiness course before they start house hunting."
+    },
+    {
+      "id": "stmt-hh-out-102",
+      "levelId": "L2",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Households leave one-on-one counseling with a written housing budget."
+    },
+    {
+      "id": "stmt-hh-out-103",
+      "levelId": "L2",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Households build a down payment through a matched savings track."
+    },
+    {
+      "id": "stmt-hh-imm-111",
+      "levelId": "L3",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Households connect with a lender or credit partner ready to take their application."
+    },
+    {
+      "id": "stmt-hh-out-105",
+      "levelId": "L2",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Owner households receive a completed repair in their existing home."
+    },
+    {
+      "id": "stmt-hh-out-106",
+      "levelId": "L2",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Households complete a rental workshop before signing a new lease."
+    },
+    {
+      "id": "stmt-hh-out-107",
+      "levelId": "L2",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Tenants receive legal representation when a landlord files for eviction."
+    },
+    {
+      "id": "stmt-hh-out-108",
+      "levelId": "L2",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Households receive referrals to housing counseling, legal aid, or lending partners."
+    },
+    {
+      "id": "stmt-hh-imm-112",
+      "levelId": "L3",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Households learn their fair housing and fair lending rights in counseling."
+    },
+    {
+      "id": "stmt-hh-imm-101",
+      "levelId": "L3",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Households know exactly what they can afford before they start shopping."
+    },
+    {
+      "id": "stmt-hh-imm-102",
+      "levelId": "L3",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Households reach the credit score their lender requires to qualify."
+    },
+    {
+      "id": "stmt-hh-imm-103",
+      "levelId": "L3",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Households hit their down payment goal and are ready to buy."
+    },
+    {
+      "id": "stmt-hh-imm-104",
+      "levelId": "L3",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Households leave counseling ready to apply for a mortgage."
+    },
+    {
+      "id": "stmt-hh-imm-105",
+      "levelId": "L3",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Owner households line up a contractor ready to start the repair."
+    },
+    {
+      "id": "stmt-hh-imm-106",
+      "levelId": "L3",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Owner households secure funding approval for a home repair project."
+    },
+    {
+      "id": "stmt-hh-imm-107",
+      "levelId": "L3",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Households understand their rights as a tenant before signing a lease."
+    },
+    {
+      "id": "stmt-hh-imm-108",
+      "levelId": "L3",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Households qualify for a permanently affordable home in the community."
+    },
+    {
+      "id": "stmt-hh-int-101",
+      "levelId": "L4",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Households close on a home after finishing homebuyer counseling."
+    },
+    {
+      "id": "stmt-hh-int-102",
+      "levelId": "L4",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Households keep their mortgage current after counseling ends."
+    },
+    {
+      "id": "stmt-hh-int-103",
+      "levelId": "L4",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Households stay in a repaired home for years, not months."
+    },
+    {
+      "id": "stmt-hh-int-104",
+      "levelId": "L4",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Tenants stay housed even after a landlord files for eviction."
+    },
+    {
+      "id": "stmt-hh-int-105",
+      "levelId": "L4",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Households living in poor conditions see those conditions improve after counseling."
+    },
+    {
+      "id": "stmt-hh-int-106",
+      "levelId": "L4",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Households spend less of their income on housing costs than before."
+    },
+    {
+      "id": "stmt-hh-int-107",
+      "levelId": "L4",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Formerly homeless households stay housed a year after counseling ends."
+    },
+    {
+      "id": "stmt-hh-int-108",
+      "levelId": "L4",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Homes stay affordable for the next buyer, not just the first."
+    },
+    {
+      "id": "stmt-hh-ult-101",
+      "levelId": "L5",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "More households in the community own their homes."
+    },
+    {
+      "id": "stmt-hh-ult-102",
+      "levelId": "L5",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Fewer renters in the community face eviction each year."
+    },
+    {
+      "id": "stmt-hh-ult-103",
+      "levelId": "L5",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Fewer households in the community pay more than they can afford for housing."
+    },
+    {
+      "id": "stmt-hh-ult-104",
+      "levelId": "L5",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "The community's rental vacancy rate stays healthy enough for renters to find a home."
+    },
+    {
+      "id": "stmt-hh-ult-105",
+      "levelId": "L5",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Fewer housing units in the community lack basic plumbing or a kitchen."
+    },
+    {
+      "id": "stmt-hh-ult-106",
+      "levelId": "L5",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "More homes in the community stay affordable for the long term."
+    },
+    {
+      "id": "stmt-hh-ult-107",
+      "levelId": "L5",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Fewer renter households in the community face an eviction filing."
+    },
+    {
+      "id": "stmt-hh-act-109",
+      "levelId": "L1",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Counsel homeowners who have fallen behind on their mortgage to avoid foreclosure."
+    },
+    {
+      "id": "stmt-hh-act-110",
+      "levelId": "L1",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Build, buy, or rehabilitate properties to add affordable rental homes in the community."
+    },
+    {
+      "id": "stmt-hh-out-110",
+      "levelId": "L2",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Homeowners complete a counseling session focused on preventing foreclosure."
+    },
+    {
+      "id": "stmt-hh-out-111",
+      "levelId": "L2",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "New or preserved affordable rental units are completed for the community's housing stock."
+    },
+    {
+      "id": "stmt-hh-imm-109",
+      "levelId": "L3",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Homeowners know their options for resolving a mortgage default."
+    },
+    {
+      "id": "stmt-hh-imm-110",
+      "levelId": "L3",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Households connect with a non-housing service identified during counseling."
+    },
+    {
+      "id": "stmt-hh-int-109",
+      "levelId": "L4",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Households who fell behind on their mortgage bring their payments current."
+    },
+    {
+      "id": "stmt-hh-int-110",
+      "levelId": "L4",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Owner households keep up regular home maintenance after repairs are done."
+    },
+    {
+      "id": "stmt-hh-ult-108",
+      "levelId": "L5",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Fewer housing units in the community are overcrowded for the people living there."
+    },
+    {
+      "id": "stmt-hh-ult-109",
+      "levelId": "L5",
+      "sector": "housing-and-homeownership",
+      "subSector": "Housing and homeownership",
+      "text": "Fewer eviction cases in the community end in a judgment against the tenant."
+    }
+  ]
+}

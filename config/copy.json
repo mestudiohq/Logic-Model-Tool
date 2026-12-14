@@ -1,0 +1,146 @@
+{
+  "configNote": "Shared (non-level-specific) teaching and UI copy for the guided builder, the nudge, the measurability flag, and export closing pages. Level-specific copy lives in config/presets/*.json.",
+  "frontDoor": {
+    "title": "Build a logic model",
+    "intro": "A logic model shows how your program is meant to work: what you do, and the changes you expect it to lead to. Choose how you want to start. Everything works offline and saves in this browser.",
+    "explainLink": "New to logic models? Read how they work",
+    "guidedTitle": "Guided builder",
+    "guidedText": "One level at a time, with examples and tips at each step. Best if this is your first logic model.",
+    "guidedButton": "Start the guided builder",
+    "exampleTitle": "Start from an example program",
+    "exampleText": "Open a finished example and change it to fit your program.",
+    "examplePick": "Choose an example",
+    "statementsTitle": "Pick ready-made statements",
+    "statementsText": "Tick the statements that fit your program, and the tool lays out the ladder for you.",
+    "statementsButton": "Choose statements",
+    "blankTitle": "Blank workbench",
+    "blankText": "Every level on one page, filled in any order. Best if you have built a logic model before.",
+    "blankButton": "Open a blank workbench",
+    "switchNote": "You can leave the guided builder for the workbench at any time, and your work comes with you."
+  },
+  "explainer": {
+    "button": "How it works",
+    "title": "How a logic model works",
+    "whatTitle": "What it is",
+    "what": "A logic model is a one-page picture of how your program is meant to work: what you do, and the changes you expect that work to lead to. Funders use it to understand your program. You can use it to plan what to track.",
+    "ladderTitle": "Read it like a ladder",
+    "ladder": "Start at the bottom with what you do. Each step up answers \"so that what?\" for the step below it. The changes near the top take longer and depend on more than your program alone.",
+    "exampleTitle": "An example, read from the bottom up",
+    "indicatorsTitle": "Indicators: how you will know",
+    "indicators": "An indicator is a number that tells you whether a change is happening, such as how many participants finish a course. Choose one or two for each statement, ones you could really collect. The tool asks whether you already collect the information. If you do not, it marks the indicator and shows other measures you could use instead, or lets you write a simpler one.",
+    "focusTitle": "Focus on what matters most",
+    "focus": "Most programs can really move only one or two outcomes. Star the one or two that matter most at each outcome level; they come first in your export.",
+    "waysTitle": "Ways to build",
+    "ways": [
+      "Guided builder: one level at a time, with examples and tips. Best if this is new to you.",
+      "Example program: open a finished example and change it to fit.",
+      "Ready-made statements: tick the statements that fit, and the tool lays out the ladder.",
+      "Blank workbench: every level on one page, filled in any order."
+    ],
+    "wordsTitle": "Use your own words",
+    "words": "Every statement and indicator can be edited, and you can write your own. If your funder uses different names for the levels, pick one of the common names or type your own: in the guided builder's first step, or under Level names in the workbench's top bar.",
+    "termsTitle": "Words you will see",
+    "terms": [
+      [
+        "Statement",
+        "One line on your ladder: something you do, or a change you expect to see."
+      ],
+      [
+        "Follows from",
+        "Which statements on the step below lead to this one. The diagram draws these links."
+      ],
+      [
+        "Data source",
+        "Where the information comes from, such as your own program records or a survey of participants."
+      ],
+      [
+        "Baseline",
+        "Where the number stands before your program starts, or at the start of the period."
+      ],
+      [
+        "Target",
+        "The number you hope to reach, and by when."
+      ],
+      [
+        "Frequency",
+        "How often you will collect the number, for example every quarter."
+      ]
+    ],
+    "savingTitle": "Saving and sharing",
+    "saving": "Your work saves in this browser on this computer. Use Save file to keep a copy or to open it on another computer. Word and Excel give you the finished logic model and an indicator table to share.",
+    "close": "Close",
+    "start": "Start the guided builder"
+  },
+  "levelNames": {
+    "pickLabel": "Other names",
+    "railTitle": "Level names",
+    "ownOption": "Type your own…",
+    "ownPlaceholder": "Type a name, then press Enter",
+    "pickTitle": "Pick another common name for this level",
+    "orientationSummary": "Does your funder use different names for the levels? (optional)",
+    "orientationHelp": "Pick the names your funder uses. You can change them later under Level names in the workbench's top bar.",
+    "defaultSuffix": "(default)"
+  },
+  "orientation": {
+    "title": "Build your logic model",
+    "teaching": "A logic model is your program's story told as a ladder: you run activities SO THAT people gain something SO THAT their situation changes. Each rung answers \"so that what?\" for the rung below. We will climb it one step at a time.",
+    "sectorLabel": "What is your program area?",
+    "sectorHelp": "This picks the example program, ready-made statements, and suggested indicators you will see. Everything stays editable.",
+    "presetLabel": "How many levels do you want on your ladder?",
+    "presetHelp": "Both are valid. If you are new to this, either works. You can change the level names below or later.",
+    "titleLabel": "What is your program called?",
+    "titlePlaceholder": "e.g. Second Chance Employment Program"
+  },
+  "guided": {
+    "workedExampleLabel": "Worked example",
+    "soThatIntro": "Check the chain: read your previous step, then finish the sentence.",
+    "pickHint": "Pick a ready-made statement and edit it, or write your own. Aim for 1-3 per step.",
+    "statementsHint": "These are starting points, not a menu to pick from. Edit anything you pick so it describes your program in your words.",
+    "activityHint": "List 2-5 activities, one per line. Plain words are fine.",
+    "skipGuide": "Skip the guide and use the workbench",
+    "indicatorsTeaching": "An indicator is how you will know a change happened, in numbers you can actually collect. A good indicator is one you can feed. A perfect indicator you cannot measure is worse than a decent one you can.",
+    "indicatorsHint": "Closest matches come first, then the ones whose data is easiest to collect. You can skip any of these and add indicators later in the workbench.",
+    "reviewTeaching": "This is your ladder, in your words. Read it bottom to top with \"so that\" between each rung. If a rung does not follow from the one below it, edit it here or in the workbench.",
+    "finish": "Open the workbench",
+    "sectorRequired": "Pick a program area to continue.",
+    "saveBankTitle": "Also save this statement to your personal bank for reuse in other projects"
+  },
+  "nudge": {
+    "starLabel": "Priority",
+    "starHint": "Star the 1-2 outcomes that matter most. Starred outcomes lead your export.",
+    "warning": "Most programs can only really move one or two outcomes. Which two matter most? You can keep the others as secondary.",
+    "indicatorMax": 2,
+    "indicatorHint": "Pick the one or two you would really collect, not everything that fits.",
+    "indicatorWarning": "Two indicators you will really collect beat ten you will not. Keep the one or two that matter most for this statement; you can remove the rest."
+  },
+  "measurability": {
+    "question": "Do you already collect this, or could you easily start?",
+    "answers": {
+      "yes": "Yes",
+      "not_yet": "Not yet",
+      "not_sure": "Not sure"
+    },
+    "flagChip": "Requires new data collection",
+    "flagExplain": "This indicator needs data you do not collect today. You can keep it; it will be marked \"requires new data collection\" in your export.",
+    "flagSwapHint": "Or swap it for another measure of the same statement, below.",
+    "alternativesLabel": "Other measures of this statement",
+    "sourceLabel": "Data source",
+    "methodLabel": "How it is collected",
+    "noAlternative": "The library holds no other measure of this statement. Write one you could collect from your own records, or keep this and let the export show it needs new data.",
+    "writeOwnLabel": "Write a simpler measure"
+  },
+  "export": {
+    "closingTitle": "Reading your logic model",
+    "closingIntro": "Your logic model reads from the bottom up. Each level leads to the next with the words \"so that.\" In your program's own words:",
+    "closingSoThat": "so that",
+    "closingOutro": "Activities are tracked with simple counts. Every level above them has indicators: the numbers that will tell you whether the change is happening. Indicators marked \"requires new data collection\" need data you do not collect yet; they are good conversation starters for what to set up next.",
+    "newDataMark": "Requires new data collection",
+    "editedOrigin": "Edited from a library indicator. Original reference retained in the editable file."
+  },
+  "fieldHelp": {
+    "baseline": "Where the number stands before your program starts, or at the start of the period",
+    "target": "The number you hope to reach, and by when",
+    "frequency": "How often you will collect the number, for example every quarter",
+    "followsFrom": "Pick which statements on the step below lead to this one. The diagram draws these links."
+  }
+}

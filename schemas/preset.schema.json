@@ -1,0 +1,47 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "preset.schema.json",
+  "title": "LadderPreset",
+  "description": "A ladder preset: an ordered list of levels with teaching copy. Files live in config/presets/; adding a preset file requires zero code changes. Level ids are stable and referenced by model rows; dataLevelIds maps each level to the indicator dataset's stable L1-L5 tags.",
+  "type": "object",
+  "required": ["id", "order", "name", "levels"],
+  "properties": {
+    "id": { "type": "string" },
+    "order": { "type": "number", "description": "Sort order in the preset picker" },
+    "name": { "type": "string" },
+    "tagline": { "type": "string" },
+    "framework": { "type": "string" },
+    "frameworkNote": { "type": "string" },
+    "configNote": { "type": "string" },
+    "levels": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["id", "code", "order", "label", "definition", "dataLevelIds"],
+        "properties": {
+          "id": { "type": "string", "description": "Stable, preset-scoped. Never change." },
+          "code": { "type": "string" },
+          "order": { "type": "number" },
+          "label": { "type": "string", "description": "Default display label; models may override per model via labelOverrides." },
+          "gacEquivalent": { "type": "string" },
+          "definition": { "type": "string" },
+          "wizardQuestion": { "type": "string" },
+          "helpText": { "type": "string", "description": "Guided-mode teaching block, target under 60 words." },
+          "examples": { "type": "array", "items": { "type": "string" } },
+          "commonMistakes": { "type": "array", "items": { "type": "string" } },
+          "soThatPrompt": { "type": ["string", "null"] },
+          "indicatorGuidance": { "type": "string" },
+          "recommendedMax": { "type": ["number", "null"], "description": "Soft cap for the priority nudge; null except outcome levels." },
+          "dataLevelIds": {
+            "type": "array",
+            "items": { "type": "string", "enum": ["L1", "L2", "L3", "L4", "L5"] },
+            "minItems": 1,
+            "description": "Which indicator dataset levels this preset level accepts."
+          },
+          "allowIndicators": { "type": "boolean", "description": "false for activity levels (tracked as counts)." }
+        }
+      }
+    }
+  }
+}

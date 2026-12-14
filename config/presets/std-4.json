@@ -1,0 +1,130 @@
+{
+  "id": "std-4",
+  "order": 2,
+  "name": "4 levels",
+  "tagline": "A simpler ladder: what you do, what it produces, what changes for people, and the bigger change in your community. Good when one outcome level is enough.",
+  "framework": "Standard simplified results chain",
+  "frameworkNote": "Activity / Output / Outcome / Goal. The Outcome level combines the first change in people (knowledge, skills, access) with the later change in behavior or condition.",
+  "configNote": "Level ids are stable and referenced by every model row. Never change an id; labels and copy are free to edit. dataLevelIds maps each level to the indicator dataset's stable L1-L5 tags; the Outcome level accepts both L3 and L4 indicators. altLabels are the common names a funder may use for a level; the grantee can pick one or type their own.",
+  "levels": [
+    {
+      "id": "F1",
+      "code": "act",
+      "order": 1,
+      "label": "Activity",
+      "altLabels": [
+        "Activities",
+        "Strategies"
+      ],
+      "gacEquivalent": "Activity",
+      "definition": "The actions or work the program carries out using its resources.",
+      "wizardQuestion": "Describe what your program does",
+      "helpText": "Activities are the things you run: classes, sessions, visits, services. You track them with simple counts, like sessions held or people served. This is the easiest step because you know your activities best.",
+      "examples": [
+        "Run weekly job readiness workshops",
+        "Provide one-on-one coaching to local business owners",
+        "Give small grants to storefront improvement projects"
+      ],
+      "commonMistakes": [
+        "Writing a result here. If it describes a change in people, it belongs higher on the ladder."
+      ],
+      "soThatPrompt": "We run these activities so that...",
+      "indicatorGuidance": "Track activities with simple completion counts rather than formal indicators.",
+      "recommendedMax": null,
+      "dataLevelIds": [
+        "L1"
+      ],
+      "allowIndicators": false
+    },
+    {
+      "id": "F2",
+      "code": "out",
+      "order": 2,
+      "label": "Output",
+      "altLabels": [
+        "Outputs",
+        "Products and services"
+      ],
+      "gacEquivalent": "Output",
+      "definition": "The actions participants take as a result of your activities. Examples are attending sessions, finishing a course or using a service.",
+      "wizardQuestion": "Describe what those activities directly produce",
+      "helpText": "Outputs are what your activities directly produce, still fully within your control: people trained, sessions delivered, projects completed. If your team did the work, the output happened, whether or not anything changed yet.",
+      "examples": [
+        "25 participants complete the full training course",
+        "Counseling sessions delivered to everyone enrolled"
+      ],
+      "commonMistakes": [
+        "\"People trained\" is an output, not an outcome. The outcome is what changes because they were trained.",
+        "Claiming change here. Outputs only say the work reached people."
+      ],
+      "soThatPrompt": "We deliver these outputs so that...",
+      "indicatorGuidance": "Count what was produced or delivered and who received it.",
+      "recommendedMax": null,
+      "dataLevelIds": [
+        "L2"
+      ],
+      "allowIndicators": true
+    },
+    {
+      "id": "F3",
+      "code": "outc",
+      "order": 3,
+      "label": "Outcome",
+      "altLabels": [
+        "Result",
+        "Participant outcome",
+        "Short- and medium-term outcome"
+      ],
+      "gacEquivalent": "Immediate and Intermediate Outcome",
+      "definition": "The change in people that follows from your outputs: what they gain, and what they then do differently.",
+      "wizardQuestion": "Describe what changes for people because of your work",
+      "helpText": "Outcomes are the change your program creates in people: what they learn or gain, and what they then do differently or how their situation improves. This ladder keeps both in one level. Most programs can really move only one or two outcomes.",
+      "examples": [
+        "Trainees gain job skills and stay employed",
+        "Participants stay in the home they bought and keep the mortgage current"
+      ],
+      "commonMistakes": [
+        "Restating an output. If it happened the moment you delivered the work, it is an output, not an outcome.",
+        "Listing every good thing that could happen. Pick the one or two changes your work most directly drives."
+      ],
+      "soThatPrompt": "This change happens so that...",
+      "indicatorGuidance": "Measure gains in knowledge, skills, or access, and changes in what people do or in their situation.",
+      "recommendedMax": 2,
+      "dataLevelIds": [
+        "L3",
+        "L4"
+      ],
+      "allowIndicators": true
+    },
+    {
+      "id": "F4",
+      "code": "goal",
+      "order": 4,
+      "label": "Community-level outcome",
+      "altLabels": [
+        "Long-term outcome",
+        "Impact",
+        "Goal",
+        "Ultimate outcome"
+      ],
+      "gacEquivalent": "Ultimate Outcome",
+      "definition": "The long-term community change you contribute to but do not control alone.",
+      "wizardQuestion": "Describe the long-term community change you contribute to",
+      "helpText": "This is the big, long-term change in your community: fewer vacant storefronts, less poverty, a stronger local economy. You contribute to it alongside many others. You do not have to prove you caused it alone.",
+      "examples": [
+        "More businesses trading in the commercial district",
+        "More residents in stable, well-paying jobs"
+      ],
+      "commonMistakes": [
+        "Claiming this change as yours alone. Your program contributes to it; it does not control it."
+      ],
+      "soThatPrompt": null,
+      "indicatorGuidance": "Use public or secondary data to track long-term community conditions.",
+      "recommendedMax": 2,
+      "dataLevelIds": [
+        "L5"
+      ],
+      "allowIndicators": true
+    }
+  ]
+}

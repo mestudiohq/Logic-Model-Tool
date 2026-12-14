@@ -1,0 +1,220 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "logic-model.schema.json",
+  "title": "LogicModel",
+  "description": "A grantee's logic model (or a bundled example). Rows tag a levelId from the model's ladder preset. Bundled examples link indicators by id (indicatorIds); runtime models carry attached indicator instances (indicators). Legacy files without presetId load as the 5-level preset (gac-5).",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "title",
+    "rows"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "sector": {
+      "type": "string"
+    },
+    "presetId": {
+      "type": "string",
+      "description": "Ladder preset id (config/presets/). Absent in legacy files; defaulted to gac-5 on load."
+    },
+    "labelOverrides": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "description": "Per-model level renames, keyed by preset level id. The preset file is never mutated."
+    },
+    "guided": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "step": {
+          "type": "number"
+        },
+        "indRow": {
+          "type": "number"
+        }
+      },
+      "description": "Guided-mode progress; present while a guided build is in flight."
+    },
+    "isExample": {
+      "type": "boolean",
+      "description": "true for bundled example/template models"
+    },
+    "sourceId": {
+      "type": "string",
+      "description": "Template model this was started from, when applicable."
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "levelId",
+          "text"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "levelId": {
+            "type": "string",
+            "description": "A level id from the model's preset (e.g. L1-L5 for gac-5, F1-F4 for std-4). Validated at runtime against the active preset."
+          },
+          "text": {
+            "type": "string"
+          },
+          "assumption": {
+            "type": "string",
+            "description": "Optional: why this level leads to the next"
+          },
+          "priority": {
+            "type": "boolean",
+            "description": "Starred priority outcome (levels with recommendedMax)."
+          },
+          "statementId": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Library statement or example-row id this row was picked from; spine key for indicator suggestions."
+          },
+          "from": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Explicit parent row IDs. Unusable imported references are retained separately in unresolvedFrom for repair."
+          },
+          "indicatorIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Bundled examples only."
+          },
+          "indicators": {
+            "type": "array",
+            "description": "Runtime models only: attached indicator instances (copies).",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "sourceId": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "statement": {
+                  "type": "string"
+                },
+                "definition": {
+                  "type": "string"
+                },
+                "dataSource": {
+                  "type": "string"
+                },
+                "collectsToday": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "yes",
+                    "not_yet",
+                    "not_sure",
+                    null
+                  ]
+                },
+                "needsNewData": {
+                  "type": "boolean"
+                },
+                "priority": {
+                  "type": "boolean",
+                  "description": "Starred priority indicator."
+                },
+                "baseline": {
+                  "type": [
+                    "string",
+                    "number"
+                  ]
+                },
+                "target": {
+                  "type": [
+                    "string",
+                    "number"
+                  ]
+                },
+                "frequency": {
+                  "type": "string"
+                },
+                "collectionMethod": {
+                  "type": "string"
+                },
+                "origin": {
+                  "type": "string"
+                },
+                "id": {
+                  "type": "string"
+                },
+                "notes": {
+                  "type": "string"
+                },
+                "edited": {
+                  "type": "boolean"
+                },
+                "original": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "origLevelId": {
+            "type": "string"
+          },
+          "unresolvedFrom": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "edited": {
+      "type": "boolean"
+    },
+    "otherSector": {
+      "type": "string"
+    },
+    "connectionOrigin": {
+      "type": "string"
+    },
+    "drafts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "workspace": {
+      "type": "object"
+    },
+    "presetLabelOverrides": {
+      "type": "object"
+    }
+  }
+}

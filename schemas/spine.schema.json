@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "spine.schema.json",
+  "title": "Spine",
+  "description": "Maps a logic-model statement/row id to candidate indicators with a match verdict. Powers indicator suggestions.",
+  "type": "object",
+  "additionalProperties": {
+    "type": "array",
+    "items": {
+      "type": "object",
+      "required": ["indicatorId", "verdict"],
+      "additionalProperties": false,
+      "properties": {
+        "indicatorId": { "type": "string" },
+        "verdict": { "type": "string", "enum": ["MATCH", "PARTIAL"] }
+      }
+    }
+  }
+}

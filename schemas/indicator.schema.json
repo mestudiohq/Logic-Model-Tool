@@ -1,0 +1,96 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "indicator.schema.json",
+  "title": "Indicator",
+  "description": "One indicator in the bundled reference set. id encodes sector-subSector-levelCode-NNN (e.g. em-wfr-imm-001).",
+  "type": "object",
+  "required": [
+    "id",
+    "statement",
+    "levelId",
+    "sector",
+    "dataSource",
+    "collectionMethod"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z]+-[a-z]+-(act|out|imm|int|ult)-[0-9]{3}$",
+      "description": "sectorCode-subSectorCode-levelCode-NNN"
+    },
+    "statement": {
+      "type": "string"
+    },
+    "definition": {
+      "type": "string"
+    },
+    "levelId": {
+      "type": "string",
+      "enum": [
+        "L1",
+        "L2",
+        "L3",
+        "L4",
+        "L5"
+      ],
+      "description": "References levels.config.json id"
+    },
+    "sector": {
+      "type": "string"
+    },
+    "subSector": {
+      "type": "string"
+    },
+    "baseline": {
+      "type": [
+        "string",
+        "number",
+        "null"
+      ],
+      "description": "Grantee-filled at runtime; null in shipped data"
+    },
+    "target": {
+      "type": [
+        "string",
+        "number",
+        "null"
+      ],
+      "description": "Grantee-filled at runtime; null in shipped data"
+    },
+    "frequency": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Grantee-filled at runtime; null in shipped data"
+    },
+    "dataSource": {
+      "type": "string",
+      "enum": [
+        "Program records",
+        "Participants",
+        "Partner or employer",
+        "Public data"
+      ]
+    },
+    "collectionMethod": {
+      "type": "string",
+      "enum": [
+        "Count from records",
+        "Survey",
+        "Test or assessment",
+        "Observation",
+        "Look up published figures"
+      ]
+    },
+    "origin": {
+      "type": "string",
+      "enum": [
+        "Sourced",
+        "Aligned",
+        "Original"
+      ]
+    }
+  }
+}

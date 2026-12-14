@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "statements.schema.json",
+  "title": "StatementLibrary",
+  "description": "Pre-made result statements beyond those derived from the example models. Statement ids are spine keys: data/spine.json may map a statement id to suggested indicators.",
+  "type": "object",
+  "required": ["statements"],
+  "properties": {
+    "schemaVersion": { "type": "string" },
+    "note": { "type": "string" },
+    "statements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "levelId", "sector", "text"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^stmt-[a-z0-9-]+$" },
+          "levelId": {
+            "type": "string",
+            "enum": ["L1", "L2", "L3", "L4", "L5"],
+            "description": "Dataset level tag (stable L1-L5), mapped to preset levels via dataLevelIds."
+          },
+          "sector": { "type": "string" },
+          "subSector": { "type": "string" },
+          "text": { "type": "string" },
+          "source": { "type": "string", "description": "Provenance of the statement text, e.g. fable-draft." }
+        }
+      }
+    }
+  }
+}
